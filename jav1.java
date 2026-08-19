@@ -1,16 +1,9 @@
 public class jav1{
-public static void main(String[] args){
-    System.out.println("this comeback is personal");
-
-    int a=10;
-    int b=20;
-    int c;
-    c=a+b;
-    System.out.println("the sum is "+c);
-
-    
+    public static void main(String[] args){
+       int items_price=500;
+       int qtr=3;
+       int total;
+       total=items_price*qtr;
+       System.out.println("the total price is:" +total);
+    }
 }
-}
-
-
-
